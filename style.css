@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0c0032;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    background: #120052;
+    padding: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* HOME */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+
+.home-content h1 {
+    font-size: 45px;
+}
+
+.home-content span {
+    color: #3ab7ff;
+}
+
+.home-content .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #3ab7ff;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-img img {
+    width: 300px;
+    border-radius: 50%;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 10%;
+}
+
+.title {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: #3ab7ff;
+}
+
+/* ABOUT */
+.about p {
+    width: 70%;
+    font-size: 20px;
+}
+
+/* SKILLS */
+.skills-box {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background: #3ab7ff;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* PROJECTS */
+.project-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #1b0066;
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact form {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    gap: 15px;
+}
+
+.contact input,
+textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    padding: 12px;
+    background: #3ab7ff;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background: #120052;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
